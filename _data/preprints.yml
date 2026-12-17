@@ -6,3 +6,9 @@
 #   venue: "arXiv"
 #   year: 2026
 #   doi: "https://doi.org/10.48550/arXiv.XXXX.XXXXX"
+
+- title: "What makes a laboratory self-driving? Mapping the SDL terminology landscape and introducing the FLEx categorization framework"
+  authors: "Alexander Böser, Kjell Kochale, Patrick Courtney, Thorsten Teutenberg, Florian Boser, Guangqi Wu, Nikhil Deshpande, Christian P. Haas, Kaiman A. Cheung, Shuyuan Zhang, Radhika Gudipati, Alexei Lapkin, Frank Glorius, Stefan Bräse"
+  venue: "ChemRxiv"
+  year: 2026
+  doi: "https://doi.org/10.26434/chemrxiv.15012533/v1"
